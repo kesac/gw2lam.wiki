@@ -4,7 +4,7 @@
 Follow these steps to setup Glam on your computer:
 
 1. **(Optional)** Download and install [.NET 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653) or higher if you don't think you already have it installed.
-1. Download the latest release of the Glam Desktop Player and extract the contents of the downloaded zip file into its own folder. There is no installer that needs to be run.
+1. Download the [latest release of the Glam Desktop Player](https://github.com/kesac/gw2lam/releases) and extract the contents of the downloaded zip file into its own folder. There is no installer that needs to be run.
 1. Add your custom soundtrack to the *music* folder. See the [Customizing Your Soundtrack](https://github.com/kesac/gw2lam/wiki/_new#customizing-your-soundtrack) section for more information.
 1. Start Guild Wars 2 and ensure your music volume is set to 0. (Your background music will come from Glam.)
 1. Start the Glam Desktop Player. 

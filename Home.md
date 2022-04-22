@@ -27,13 +27,13 @@ Music can be customized while both GW2 and Glam are running. You will need to ex
 Glam also allows you to define your custom soundtrack in an XML file for a greater degree of control. Create a file called *music.xml* inside the *music* folder with a "glam" tag as the root node. An example file is provided below:
 
     <glam>
-        <fallback folder="Adventurous" />
-        <region folder="Capitals">
+        <folder name="Adventurous" type="fallback"/>
+        <folder name="Capitals">
             <map name="Divinity's Reach"/>
             <map name="Rata Sum"/>
             <map name="The Grove"/>
         </region>
-        <region folder="Peaceful">
+        <folder name="Peaceful">
             <map name="Queensdale"/> 
             <map name="Caledon Forest"/> 
         </region>
